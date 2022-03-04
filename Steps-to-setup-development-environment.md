@@ -16,3 +16,8 @@ c) Build and connect Custom Airflow, MongoDB and Mongo Seed DB ():
 d) Register Admin user roles in Airflow:
    1. `docker exec airflow airflow users create --username admin --password admin --role Admin --firstname user1 --lastname user1 --email admin@email.com`
 
+e) Go to 'localhost:8080' on browser to see Airflow login page. Enter username and password as admin
+
+f) To run tasks in BoCW_Pipeline_Dev dag, enable it and click on 'Trigger Dag' in 'Actions'. This triggers downlowding data from MongoDB and load it into BigQuery data set 
+
+
