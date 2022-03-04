@@ -1,4 +1,14 @@
-# Build custom Airflow image:
+a) Create folders for DB and intermedaite mongo data dump:
+   1. Command: `mkdir data/bocw-mongodb`
+   2. we need to delete and recreate this DB folder each time we spin airflow for development(may be can fix it later)
+b) Build custom Airflow image:
    1. Install Mongo-Tools to be able to dump data from MongoDB server 
    2. Reassign UID inside airflow to that of Host to fix permission issues in Airflow to access shared Volumes
-   3. Command in shell at Root git folder: `docker build --build-arg DOCKER_UID=$(id -u) --rm -t custom-airflow .` 
+   3. Command: `docker build --build-arg DOCKER_UID=$(id -u) --rm -t custom-airflow .` 
+c) Build and connect Custom Airflow, MongoDB and Mongo Seed DB ():
+   1. We use custom Airflow image built in the previous step to build and run our Tasks/Dags
+   2. MongoDB is used as a proxy to AWS Document DB for development environment
+   3. MongoDBInit DB is used to load test data into MongoDB 
+   4. Command: docker-compose up 
+d) Register Admin user roles in Airflow:
+   1. 
