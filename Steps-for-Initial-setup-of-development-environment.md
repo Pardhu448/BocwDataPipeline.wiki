@@ -10,7 +10,7 @@ c) Build and connect Custom Airflow, MongoDB and Mongo Seed DB (to load initial 
    1. We use custom Airflow image built in the previous step to build and run our Tasks/Dags
    2. MongoDB is used as a proxy to AWS Document DB for development environment
    3. MongoDBInit DB is used to load test data into MongoDB 
-   4. **Command: ** `docker-compose up -d` 
+   4. **Command:** `docker-compose up -d` 
 
 d) Register Admin user roles in Airflow:
    1. `docker exec airflow airflow users create --username admin --password admin --role Admin --firstname user1 --lastname user1 --email admin@email.com`
