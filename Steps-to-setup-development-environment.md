@@ -1,3 +1,5 @@
+
+### Steps for Initial setup:
 a) Create folders for dev Mongo DB:
    1. **Command:** `mkdir data/bocw-mongodb`
 
