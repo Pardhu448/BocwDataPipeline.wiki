@@ -1,6 +1,6 @@
 
 ### Steps for Initial setup:
-a) Create folders for dev Mongo DB:
+a) Create folders for dev Mongo DB:(Optional)
    1. **Command:** `mkdir data/bocw-mongodb`
 
 b) Build custom Airflow image:
