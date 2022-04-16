@@ -19,13 +19,17 @@ d) Register Admin user roles in Airflow:
 
 e) Go to 'localhost:8080' on browser to see Airflow login page. Enter username and password as admin
 
-f) To run tasks in BoCW_Pipeline_Dev dag, enable it and click on 'Trigger Dag' in 'Actions'. This triggers downlowding data from MongoDB and load it into BigQuery data set 
+f) Import airflow variables required for this project from here '/dags/airflowVariables.json'
 
-g) To stop the setup after initial devlopment, run `docker-compose down` in the root folder
+g) To run tasks in BoCW_Pipeline_Dev dag, enable it and click on 'Trigger Dag' in 'Actions'. This triggers downlowding data from MongoDB and load it into BigQuery data set 
+
+h) To stop the setup after initial devlopment, run `docker-compose down` in the root folder
 
 ### Steps invovled in subsequent runs (after initial setup is done once):
 a) Spin up all the containers required: `docker-compose up`
 
 b) In a new terminal, run command(this can be fixed to persist admin user later): `docker exec airflow airflow users create --username admin --password admin --role Admin --firstname user1 --lastname user1 --email admin@email.com`
 
-c) Write new dags and test them by running on web UI
+c)Import airflow variables required for this project from here '/dags/airflowVariables.json'
+
+d) Write new dags and test them by running on web UI
